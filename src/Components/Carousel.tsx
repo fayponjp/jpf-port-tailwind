@@ -1,8 +1,8 @@
 import fastImg from '../assets/fasting active.png';
 import dibaGets from '../assets/dibagets home.png';
 import ivMonitoring from '../assets/iv monitoring spread.png';
-// import notWordle from '../assets/not-wordle.png';
-import tryal from '../assets/tryal.png';
+import notWordle from '../assets/not-wordle.png';
+// import tryal from '../assets/tryal.png';
 
 import SectionHeader from './SectionHeader';
 import { useState } from 'react';
@@ -48,7 +48,7 @@ const Projects: CarouselItemProps[] = [
     },
     {
         projKey: 3,
-        img: tryal,
+        img: notWordle,
         subtopic: 'Web Application',
         name: 'GameTryal',
         liveUrl: 'https://fayponjp.github.io/browser-games/',

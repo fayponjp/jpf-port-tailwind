@@ -1,8 +1,7 @@
 import fastImg from '../assets/fasting active.png';
 import dibaGets from '../assets/dibagets home.png';
 import ivMonitoring from '../assets/iv monitoring spread.png';
-import notWordle from '../assets/not-wordle.png';
-// import tryal from '../assets/tryal.png';
+import browserGames from '../assets/browser-games.png';
 
 import SectionHeader from './SectionHeader';
 import { useState } from 'react';
@@ -48,9 +47,9 @@ const Projects: CarouselItemProps[] = [
     },
     {
         projKey: 3,
-        img: notWordle,
+        img: browserGames,
         subtopic: 'Web Application',
-        name: 'GameTryal',
+        name: 'BrowserGames',
         liveUrl: 'https://fayponjp.github.io/browser-games/',
         githubUrl: 'https://github.com/fayponjp/browser-games',
         desc: (
@@ -121,13 +120,16 @@ function CarouselItem({
                 isActive ? 'visible opacity-100' : 'invisible opacity-0'
             }`}
         >
-            <div className='mx-auto grid lg:gap-4 gap-8 max-w-[90%] lg:max-w-7xl place-items-center lg:grid-cols-2'>
-                <img
-                    src={img}
-                    className='rounded-xl object-cover max-h-160 max-w-full opacity-95 lg:order-0 order-1'
-                    alt=''
-                />
-                <div className='box-border flex flex-col w-fit text-white lg:place-self-start'>
+            <div className='w-full lg:max-w-5xl h-full mx-auto relative'>
+                <div className='h-full overflow-hidden'>
+                    <div className='inset-0 absolute z-20 '></div>
+                    <img
+                        src={img}
+                        className='z-10 object-cover max-h-full max-w-full opacity-85 lg:order-0 order-1'
+                        alt=''
+                    />
+                </div>
+                <div className='absolute left-0 bottom-15 z-40 bg-gray-800/90 h-fit max-w-[65%] text-white p-4'>
                     <div className='font-semibold text-orange-100'>
                         {subtopic}
                     </div>
@@ -246,7 +248,7 @@ export default function Carousel() {
     return (
         <section
             id='projects'
-            className='relative ml-[calc(50%-50vw)] h-screen w-screen bg-(--bg-header-dark) pt-4'
+            className='relative ml-[calc(50%-50vw)] h-screen w-screen bg-[#373442] pt-4'
         >
             <SectionHeader
                 title='Projects'
@@ -255,9 +257,9 @@ export default function Carousel() {
             <div className='relative mx-auto mb-20 flex h-[90%] w-full flex-col px-8 lg:w-5xl lg:p-0'>
                 <ul className='list'>{carouselItems}</ul>
 
-                <ul className='invisible absolute bottom-20 z-20 flex max-w-max gap-5 lg:visible lg:left-[45%]'>
+                {/* <ul className='invisible absolute bottom-20 z-20 flex max-w-max gap-5 lg:visible lg:left-[45%]'>
                     {thumbnailItems}
-                </ul>
+                </ul> */}
 
                 <nav className='bottom-0 left-[25%] z-20 mx-auto mt-auto flex gap-8 text-white lg:left-[45%]'>
                     <button

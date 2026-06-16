@@ -67,7 +67,7 @@ function App() {
                             <p className='text-2xl'>
                                 Hi<span>!</span> I'm
                             </p>
-                            <p className='text-graygreen mb-3 text-5xl font-semibold lg:text-7xl'>
+                            <p className='text-graygreen font-mono mb-3 text-5xl font-semibold lg:text-7xl'>
                                 Jon Paulo Faypon{' '}
                                 <span className='text-gray-sub align-super text-2xl'>
                                     <sup>(Fayps)</sup>

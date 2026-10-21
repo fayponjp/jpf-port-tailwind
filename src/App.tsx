@@ -9,12 +9,14 @@ import Resume from './Components/Resume';
 import { useState } from 'react';
 import Carousel from './Components/Carousel';
 import Guestbook from './Components/Guestbook';
+import TransitionCurtain from './Components/TransitionCurtain';
 
 function App() {
     const [showGuestBook, setShowGuestBook] = useState(false);
 
     return (
         <div className='flex-end relative grid min-h-screen grid-rows-[auto_1fr_auto] overflow-x-hidden bg-linear-to-b from-(--bg-bluegray) to-orange-50'>
+            <TransitionCurtain/>
             <header className='text-gray-profile fixed top-3 right-5 z-30 text-sm'>
                 <nav className='flex flex-col'>
                     <button

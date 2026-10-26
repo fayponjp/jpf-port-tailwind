@@ -90,7 +90,8 @@
         }
     }
 
-    --animate-typewriter: typeeffect 1s steps(18) forwards, blink 1s step-end infinite;
+    --animate-typewriter:
+        typeeffect 1s steps(18) forwards, blink 1s step-end infinite;
 
     @keyframes typeeffect {
         from {
@@ -105,6 +106,30 @@
     @keyframes blink {
         50% {
             border-color: transparent;
+        }
+    }
+
+    --animate-slide-up: slide-up forwards 3000ms;
+    --animate-slide-up-delay: slide-up forwards 3000ms 900ms;
+    @keyframes slide-up {
+        from {
+            transform: translateY(-100%);
+        }
+
+        to {
+            transform: translateY(0%);
+        }
+    }
+
+    --animate-slide-down: slide-down forwards 3000ms 450ms;
+
+    @keyframes slide-down {
+        from {
+            transform: translateY(100%);
+        }
+
+        to {
+            transform: translateY(0%);
         }
     }
 }
